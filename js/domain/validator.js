@@ -114,8 +114,12 @@ export function validateConfig(stores, globalConfig) {
       errors.push(`${storeLabel} の name は空でない文字列である必要があります。`);
     }
 
-    if (typeof store.shortName !== "string" || store.shortName.trim() === "") {
-      errors.push(`${storeLabel} の shortName は空でない文字列である必要があります。`);
+    if (
+      store.shortName !== undefined &&
+      store.shortName !== null &&
+      typeof store.shortName !== "string"
+    ) {
+      errors.push(`${storeLabel} の shortName は文字列である必要があります（省略可）。`);
     }
 
     if (

@@ -18,21 +18,20 @@ export const STORES = [
   {
     code: 0,
     id: "store_a",
-    name: "A店",
-    shortName: "A",
+    name: "夢学",
+    shortName: "",
     color: "#2563eb",
     location: "",
     mergeGapMinutes: GLOBAL_CONFIG.defaultMergeGapMinutes,
     schedules: {
       weekday: [
-        { index: 0, label: "平日朝", startMin: 540, endMin: 780 },  // 09:00-13:00
+        { index: 0, label: "平日朝", startMin: 570, endMin: 780 },  // 09:30-13:00
         { index: 1, label: "平日昼", startMin: 780, endMin: 1020 }, // 13:00-17:00
-        { index: 2, label: "平日夜", startMin: 1020, endMin: 1320 }, // 17:00-22:00
+        { index: 2, label: "平日夜", startMin: 1020, endMin: 1260 }, // 17:00-21:00
       ],
       holiday: [
-        { index: 3, label: "休日A", startMin: 510, endMin: 750 },   // 08:30-12:30
-        { index: 4, label: "休日B", startMin: 750, endMin: 1020 },  // 12:30-17:00
-        { index: 5, label: "休日C", startMin: 1020, endMin: 1290 }, // 17:00-21:30
+        { index: 3, label: "休日午前", startMin: 570, endMin: 900 },   // 09:30-15:00
+        { index: 4, label: "休日午後", startMin: 900, endMin: 1260 },  // 15:00-21:00
       ],
     },
   },
@@ -40,16 +39,16 @@ export const STORES = [
   {
     code: 1,
     id: "store_b",
-    name: "B店",
-    shortName: "B",
+    name: "さいちゅ",
+    shortName: "",
     color: "#059669",
     location: "",
     mergeGapMinutes: GLOBAL_CONFIG.defaultMergeGapMinutes,
     schedules: {
       weekday: [
-        { index: 0, label: "早番", startMin: 600, endMin: 840 },   // 10:00-14:00
-        { index: 1, label: "中番", startMin: 840, endMin: 1080 },  // 14:00-18:00
-        { index: 2, label: "遅番", startMin: 1080, endMin: 1320 }, // 18:00-22:00
+        { index: 0, label: "朝", startMin: 480, endMin: 750 },   // 08:00-12:30
+        { index: 1, label: "昼", startMin: 750, endMin: 990 },   // 12:30-16:30
+        { index: 2, label: "夜", startMin: 990, endMin: 1260 },  // 16:30-21:00
       ],
       // holiday 省略 -> weekday と完全同一扱い
     },
@@ -58,14 +57,14 @@ export const STORES = [
   {
     code: 2,
     id: "store_c",
-    name: "C店",
-    shortName: "C",
+    name: "夢八",
+    shortName: "",
     color: "#d97706",
     location: "",
     mergeGapMinutes: GLOBAL_CONFIG.defaultMergeGapMinutes,
     schedules: {
       weekday: [
-        { index: 0, label: "通常", startMin: 1080, endMin: 1320 }, // 18:00-22:00
+        { index: 0, label: "通常", startMin: 540, endMin: 1140 }, // 09:00-19:00
       ],
     },
   },

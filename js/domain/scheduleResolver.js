@@ -1,6 +1,16 @@
 import { getDayType } from "./dayType.js";
 
 /**
+ * 店舗の短縮表示名を解決する（shortName 省略・未記入時は name にフォールバック）
+ */
+export function getStoreShortName(store) {
+  if (typeof store?.shortName === "string" && store.shortName.trim() !== "") {
+    return store.shortName.trim();
+  }
+  return store?.name ?? "?";
+}
+
+/**
  * 店舗の休日スロット配列を解決する（holiday 省略/null 時は weekday を適用）
  */
 export function getEffectiveHolidaySlots(store) {

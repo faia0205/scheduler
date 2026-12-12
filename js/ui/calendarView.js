@@ -8,6 +8,7 @@ import {
   isJapaneseHoliday,
   parseYearMonth,
 } from "../domain/dayType.js";
+import { getStoreShortName } from "../domain/scheduleResolver.js";
 import { getBrushApplicability } from "./brushView.js";
 
 /**
@@ -124,7 +125,7 @@ export function renderCalendarView(
           badge.classList.add("is-active-store");
         }
         badge.style.backgroundColor = store?.color ?? "#475569";
-        badge.textContent = `${store?.shortName ?? "?"}:${ev.description}`;
+        badge.textContent = `${getStoreShortName(store)}:${ev.description}`;
         badge.title = `${ev.title} (${ev.description})`;
         badges.appendChild(badge);
       }
