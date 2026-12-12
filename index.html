@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>バイトシフトカレンダー登録支援</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="app-header__top">
+          <h1 class="app-title">バイトシフト登録支援</h1>
+          <button
+            type="button"
+            id="clear-month-btn"
+            class="btn btn--ghost btn--sm"
+            aria-label="表示中の月の入力をクリア"
+          >
+            今月をクリア
+          </button>
+        </div>
+        <nav class="month-nav" aria-label="表示年月の切替">
+          <button
+            type="button"
+            id="prev-month-btn"
+            class="month-nav__btn"
+            aria-label="前月へ"
+          >
+            &lt; 前月
+          </button>
+          <div id="month-label" class="month-nav__label" aria-live="polite">
+            ----年--月
+          </div>
+          <button
+            type="button"
+            id="next-month-btn"
+            class="month-nav__btn"
+            aria-label="翌月へ"
+          >
+            翌月 &gt;
+          </button>
+        </nav>
+      </header>
+
+      <div id="top-banners" class="top-banners"></div>
+
+      <main class="app-main">
+        <section
+          id="brush-section"
+          class="card brush-section"
+          aria-label="店舗とシフトブラシの選択"
+        ></section>
+
+        <section
+          id="calendar-section"
+          class="card calendar-section"
+          aria-label="月間カレンダー"
+        ></section>
+
+        <section
+          id="export-section"
+          class="card export-section"
+          aria-label="カレンダー出力と共有"
+        ></section>
+      </main>
+    </div>
+
+    <div
+      id="toast"
+      class="toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
